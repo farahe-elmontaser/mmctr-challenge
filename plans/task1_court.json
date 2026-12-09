@@ -1,0 +1,8 @@
+[
+ {"kind":"task1","name":"t1_concat","modalities":"text,image,tags","fusion":"concat","epochs":3,"patience":1},
+ {"kind":"task1","name":"t1_gate","modalities":"text,image,tags","fusion":"gate","epochs":3,"patience":1},
+ {"kind":"task1","name":"t1_gate_collab","modalities":"text,image,tags,collab","fusion":"gate","epochs":3,"patience":1},
+ {"kind":"ctr","name":"din_t1_concat","model":"DIN","emb_from":"t1_concat","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"learning_rate":1e-3,"batch_size":8192,"epochs":4,"patience":1,"tag":"task1"},
+ {"kind":"ctr","name":"din_t1_gate","model":"DIN","emb_from":"t1_gate","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"learning_rate":1e-3,"batch_size":8192,"epochs":4,"patience":1,"tag":"task1"},
+ {"kind":"ctr","name":"din_t1_gate_collab","model":"DIN","emb_from":"t1_gate_collab","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"learning_rate":1e-3,"batch_size":8192,"epochs":4,"patience":1,"tag":"task1"}
+]

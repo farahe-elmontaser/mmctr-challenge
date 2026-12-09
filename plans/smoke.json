@@ -1,0 +1,5 @@
+[
+ {"kind":"task1","name":"s_gate","modalities":"text,image,tags,collab","fusion":"gate","train_limit":5000,"valid_limit":2000,"epochs":1},
+ {"kind":"ctr","name":"s_din","model":"DIN","emb_from":"s_gate","train_limit":3000,"valid_limit":2000,"epochs":1},
+ {"kind":"ctr","name":"s_trf_lw","model":"TransformerCTR","listwise":0.5,"batch_size":1000,"train_limit":3000,"valid_limit":2000,"epochs":1}
+]

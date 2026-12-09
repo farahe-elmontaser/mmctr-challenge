@@ -1,0 +1,13 @@
+[
+ {"kind":"ctr","name":"din_official_d64_r1e-6","model":"DIN","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"learning_rate":1e-3,"batch_size":8192,"epochs":20,"patience":2,"tag":"baseline grid"},
+ {"kind":"ctr","name":"din_official_d32_r1e-6","model":"DIN","embedding_dim":32,"embedding_regularizer":1e-6,"net_dropout":0.1,"learning_rate":1e-3,"batch_size":8192,"epochs":20,"patience":2,"tag":"baseline grid"},
+ {"kind":"ctr","name":"din_official_d64_r1e-7","model":"DIN","embedding_dim":64,"embedding_regularizer":1e-7,"net_dropout":0.1,"learning_rate":1e-3,"batch_size":8192,"epochs":20,"patience":2,"tag":"baseline grid"},
+ {"kind":"ctr","name":"mlp_meanpool","model":"MLP","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"batch_size":8192,"epochs":20,"patience":2,"tag":"simple"},
+ {"kind":"ctr","name":"deepfm","model":"DeepFM","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"batch_size":8192,"epochs":20,"patience":2,"tag":"simple"},
+ {"kind":"ctr","name":"trf_full","model":"TransformerCTR","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.2,"batch_size":4096,"epochs":20,"patience":2,"tag":"main"},
+ {"kind":"ctr","name":"trf_listwise05","model":"TransformerCTR","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.2,"batch_size":4095,"listwise":0.5,"epochs":20,"patience":2,"tag":"loss"},
+ {"kind":"ctr","name":"trf_no_sim","model":"TransformerCTR","use_sim":false,"embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.2,"batch_size":4096,"epochs":20,"patience":2,"tag":"ablation"},
+ {"kind":"ctr","name":"trf_no_selfattn","model":"TransformerCTR","use_transformer":false,"embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.2,"batch_size":4096,"epochs":20,"patience":2,"tag":"ablation"},
+ {"kind":"ctr","name":"trf_no_cross","model":"TransformerCTR","use_cross":false,"embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.2,"batch_size":4096,"epochs":20,"patience":2,"tag":"ablation"},
+ {"kind":"ctr","name":"trf_d128","model":"TransformerCTR","embedding_dim":128,"embedding_regularizer":1e-6,"net_dropout":0.2,"batch_size":4096,"epochs":20,"patience":2,"tag":"capacity"}
+]

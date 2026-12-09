@@ -1,0 +1,15 @@
+[
+ {"kind":"title","model":"intfloat/multilingual-e5-base"},
+ {"kind":"task1","name":"t1_text_only","modalities":"text","fusion":"mean"},
+ {"kind":"task1","name":"t1_image_only","modalities":"image","fusion":"mean"},
+ {"kind":"task1","name":"t1_concat_content","modalities":"text,image,tags,title","fusion":"concat"},
+ {"kind":"task1","name":"t1_fixed_content","modalities":"text,image,tags,title","fusion":"fixed"},
+ {"kind":"task1","name":"t1_gate_content","modalities":"text,image,tags,title","fusion":"gate"},
+ {"kind":"task1","name":"t1_gate_all","modalities":"text,image,tags,title,collab","fusion":"gate"},
+ {"kind":"ctr","name":"din_emb_t1_text_only","model":"DIN","emb_from":"t1_text_only","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"batch_size":8192,"epochs":20,"patience":2,"tag":"task1"},
+ {"kind":"ctr","name":"din_emb_t1_image_only","model":"DIN","emb_from":"t1_image_only","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"batch_size":8192,"epochs":20,"patience":2,"tag":"task1"},
+ {"kind":"ctr","name":"din_emb_t1_concat_content","model":"DIN","emb_from":"t1_concat_content","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"batch_size":8192,"epochs":20,"patience":2,"tag":"task1"},
+ {"kind":"ctr","name":"din_emb_t1_fixed_content","model":"DIN","emb_from":"t1_fixed_content","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"batch_size":8192,"epochs":20,"patience":2,"tag":"task1"},
+ {"kind":"ctr","name":"din_emb_t1_gate_content","model":"DIN","emb_from":"t1_gate_content","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"batch_size":8192,"epochs":20,"patience":2,"tag":"task1"},
+ {"kind":"ctr","name":"din_emb_t1_gate_all","model":"DIN","emb_from":"t1_gate_all","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"batch_size":8192,"epochs":20,"patience":2,"tag":"task1"}
+]

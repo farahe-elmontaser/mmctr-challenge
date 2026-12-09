@@ -1,0 +1,5 @@
+torch>=2.0
+polars>=1.0
+numpy
+pandas
+scikit-learn

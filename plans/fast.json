@@ -1,0 +1,4 @@
+[
+ {"kind":"ctr","name":"din_official_d64","model":"DIN","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.1,"learning_rate":1e-3,"batch_size":8192,"epochs":10,"patience":2,"tag":"baseline"},
+ {"kind":"ctr","name":"trf_full","model":"TransformerCTR","embedding_dim":64,"embedding_regularizer":1e-6,"net_dropout":0.2,"batch_size":4096,"epochs":10,"patience":2,"tag":"main"}
+]
