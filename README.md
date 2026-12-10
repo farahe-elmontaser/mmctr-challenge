@@ -1,7 +1,10 @@
 # MM-CTR Challenge : prédire les clics sur des vidéos courtes
  
 Projet réalisé pour le **MM-CTR Challenge (WWW 2025)**, sur le jeu de données **MicroLens** ([Codabench, compétition 5372](https://www.codabench.org/competitions/5372/)).
- 
+
+🎥 **Vidéo de présentation** : [Regarder sur Google Drive](https://drive.google.com/file/d/1UsULJaTzlmNd5Qbh_7Ux6aN3MyiJGfgi/view?usp=sharing)
+
+
 Le but est de prédire si un utilisateur va cliquer sur une vidéo, à partir de son historique et du contenu multimodal des vidéos (titre, image de couverture, tags).
  
 ![Graphical abstract](figures/graphical_abstract.png)
